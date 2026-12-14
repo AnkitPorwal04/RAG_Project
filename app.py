@@ -25,7 +25,7 @@ if "vectors" not in st.session_state:
     st.session_state.final_documents=st.session_state.text_splitter.split_documents(st.session_state.docs)
     st.session_state.vectors=FAISS.from_documents(st.session_state.final_documents,st.session_state.embeddings)
 
-st.title("ChatGroq by Ankit 🚀😎")
+st.title("ContextIQ · Retrieval-Augmented AI Assistant")
 # using/creating the LLM
 llm=ChatGroq(groq_api_key=groq_api_key,
              model_name="llama-3.1-8b-instant")
